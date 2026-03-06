@@ -1,0 +1,13 @@
+Target,Model,LOO R²,LOO MAE,LOO RMSE,5-Fold R²,5-Fold ±
+Protein Productivity (g/L/h),Linear Regression,0.801,0.1435,0.148,0.942,0.021
+Protein Productivity (g/L/h),Ridge,0.757,0.1494,0.1634,0.946,0.019
+Protein Productivity (g/L/h),Lasso,0.293,0.2379,0.2786,0.939,0.021
+Protein Productivity (g/L/h),Random Forest,-0.026,0.2843,0.3356,0.976,0.005
+Total OPEX ($/kg),Linear Regression,-0.404,0.3478,0.3833,0.82,0.072
+Total OPEX ($/kg),Ridge,0.085,0.269,0.3094,0.826,0.071
+Total OPEX ($/kg),Lasso,-0.846,0.4277,0.4394,0.829,0.04
+Total OPEX ($/kg),Random Forest,-0.11,0.3008,0.3408,0.832,0.063
+GHG Emissions (kg CO₂eq/kg),Linear Regression,-0.484,0.1313,0.1432,0.732,0.102
+GHG Emissions (kg CO₂eq/kg),Ridge,0.063,0.1003,0.1138,0.758,0.077
+GHG Emissions (kg CO₂eq/kg),Lasso,-0.767,0.1483,0.1563,0.754,0.04
+GHG Emissions (kg CO₂eq/kg),Random Forest,-0.174,0.113,0.1274,0.805,0.067

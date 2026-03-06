@@ -1,0 +1,7 @@
+strain_id,protein_productivity_g_L_h,reactors_needed,production_capacity_tons_year,substrate_cost_usd_per_kg,energy_cost_usd_per_kg,labor_cost_usd_per_kg,overhead_cost_usd_per_kg,total_opex_usd_per_kg,capex_million_usd,water_consumption_L_per_kg,energy_consumption_kwh_per_kg,land_use_m2_per_kg,land_use_cm2_per_kg
+Strain_1,0.68,2,1088.0,1.92,0.2,0.06,0.88,3.06,12.0,32.1,1.71,0.0009,9.0
+Strain_2,1.307,1,1045.3,2.11,0.14,0.03,0.91,3.19,6.0,32.2,1.13,0.0005,5.0
+Strain_3,0.967,2,1546.7,1.44,0.16,0.06,0.66,2.32,12.0,32.1,1.32,0.0009,9.0
+Strain_4,0.767,2,1226.7,1.69,0.19,0.06,0.78,2.72,12.0,32.1,1.58,0.0009,9.0
+Strain_5,0.957,2,1530.7,1.76,0.17,0.06,0.79,2.78,12.0,32.2,1.38,0.0009,9.0
+Strain_6,1.65,1,1320.0,1.54,0.11,0.03,0.67,2.36,6.0,32.1,0.9,0.0005,5.0

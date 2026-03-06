@@ -1,0 +1,6 @@
+protein_source,water_use_L_per_kg_protein,land_use_m2_per_kg_protein,ghg_emissions_kg_co2eq_per_kg,energy_use_kwh_per_kg
+Beef,15000,250,50.0,60.0
+Chicken,4000,45,8.0,25.0
+Pork,6000,55,13.0,33.0
+Soy,2500,15,2.5,0.7
+Pea,1500,8,1.5,3.5
